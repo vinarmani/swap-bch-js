@@ -1,24 +1,24 @@
 {
   "name": "swap-bch-js",
-  "version": "2.1.0",
-  "description": "Signal, Watch and Pay (SWaP) Protocol on the Bitcoin Cash blockchain",
+  "version": "3.0.0",
+  "description": "Signal, Watch and Pay (SWaP) Protocol on the eCash (XEC) blockchain",
   "main": "index.js",
   "files": [
     "lib/",
     "dist/"
   ],
   "scripts": {
-    "test": "mocha",
-    "build": "browserify index.js --standalone swap-bch-js > dist/swap-bch-js.js && uglifyjs dist/swap-bch-js.js > dist/swap-bch-js.min.js"
+    "test": "node --test --experimental-test-coverage test/*.test.js",
+    "build": "node browser/build.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vinarmani/swap-bch-js.git"
   },
   "keywords": [
-    "BCH",
+    "XEC",
     "bfp",
-    "bitcoin",
+    "ecash",
     "swap",
     "cash",
     "slp",
@@ -35,22 +35,22 @@
   },
   "homepage": "https://github.com/vinarmani/swap-bch-js#readme",
   "dependencies": {
+    "bcash": "git+https://github.com/badger-cash/bcash.git#v3.0.2-ecash",
+    "bcrypto": "git+https://github.com/bcoin-org/bcrypto.git#semver:~5.5.2",
     "buffer-reverse": "^1.0.1",
-    "eccrypto-js": "^4.3.5",
-    "grpc-bchrpc-node": "^0.10.0",
-    "grpc-bchrpc-web": "^0.5.0",
-    "i": "^0.3.6",
-    "npm": "^6.13.7",
-    "varuint-bitcoin": "^1.1.2",
-    "wif": "^2.0.6"
+    "varuint-bitcoin": "^1.1.2"
   },
   "devDependencies": {
-    "bitcoincashjs-lib": "github:Bitcoin-com/bitcoincashjs-lib#28447b40a4ccd23913f7ade6589dc7214c99e60a",
-    "browserify": "^16.2.2",
-    "jeton-lib": "^1.6.3",
-    "mocha": "^5.2.0",
-    "slp-sdk": "^4.15.0",
-    "uglify-es": "^3.3.9",
-    "bitbox-sdk": "^8.3.0"
+    "assert": "^2.1.0",
+    "buffer": "^6.0.3",
+    "esbuild": "0.28.2",
+    "events": "^3.3.0",
+    "path-browserify": "^1.0.1",
+    "process": "^0.11.10",
+    "util": "^0.12.5"
+  },
+  "resolutions": {
+    "nan": "^2.23.0",
+    "tar": "^8.0.2"
   }
 }

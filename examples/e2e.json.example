@@ -1,6 +1,6 @@
 {
     "collectWif": WIF_FOR_ADDRESS_TO_COLLECT_FUNDS,
-    "collectAddress": BITCOINCASH_ADDRESS_TO_COLLECT_FUNDS,
+    "collectAddress": ECASH_ADDRESS_TO_COLLECT_FUNDS,
 
     "wifArray": [
             WIF_OF_OFFERING_PARTY,
